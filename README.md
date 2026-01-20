@@ -45,4 +45,4 @@ python -m PyInstaller --noconfirm --onefile --windowed --name "PDFUnlocker" --co
 The output executable will be located in the `dist/` folder.
 
 ## License
-[Your License Here]
+MIT License
